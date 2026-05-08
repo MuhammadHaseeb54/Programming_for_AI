@@ -1,0 +1,2 @@
+news_api = pub_74851deb67a5ca8e80c99ad4e82ad2050cbd4
+news_api_url = https://newsdata.io/api/1/latest?apikey=pub_74851deb67a5ca8e80c99ad4e82ad2050cbd4&q=pizza
